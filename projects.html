@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Projects by Naveen Raj: VaultGuard, EstateFlow, Bee.io, and Inventra, with problem and solution breakdowns.">
+  <title>Projects | Naveen Raj</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Shared Header ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Naveen<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page Hero ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Selected work</span>
+        <h1 style="margin-top:1rem">Projects <span class="serif-accent">&amp; case studies</span></h1>
+        <p>Each project below includes the problem it addresses, how I approached it, and the technologies behind it.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem">
+      <div class="container">
+
+        <!-- ===== Project 1: VaultGuard ===== -->
+        <article class="project" id="vaultguard">
+          <div class="project-head">
+            <div>
+              <span class="big-num">01</span>
+              <h2>VaultGuard</h2>
+              <span class="serif-accent">Multi-User Zero-Knowledge Password Manager &amp; Security Vault</span>
+            </div>
+             <figure class="project-shot">
+              <img src="image/vaultguard.jpg" alt="VaultGuard password manager showing the Add New Account form" width="1200" height="675" loading="lazy">
+            </figure>
+            <div class="card-links">
+              <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+              <!-- <span class="soon" aria-disabled="true">Live demo: coming soon</span> -->
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <p class="label">The problem</p>
+              <p>People need a secure place to store many account passwords without trusting a service with readable copies of them.</p>
+            </div>
+            <div class="case-block solution">
+              <p class="label">The solution</p>
+              <ul>
+                <li>Multi-user password manager using AES-256 Fernet encryption and PBKDF2-HMAC-SHA256 key stretching (100,000 iterations).</li>
+                <li>Flask REST API backend with a web frontend, including account search, show/hide password controls, and clipboard actions.</li>
+                <li>Password generation with entropy scoring and a 120-day password-rotation audit feature.</li>
+                <li>Prepared for web deployment, with repository hygiene applied to sensitive cryptographic data.</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="tags" aria-label="Technologies used">
+            <li class="tag tag-red">Python</li>
+            <li class="tag">Flask</li>
+            <li class="tag">Cryptography</li>
+            <li class="tag">AES-256</li>
+            <li class="tag">PBKDF2</li>
+          </ul>
+        </article>
+
+        <!-- ===== Project 2: EstateFlow ===== -->
+        <article class="project" id="estateflow">
+          <div class="project-head">
+            <div>
+              <span class="big-num">02</span>
+              <h2>EstateFlow</h2>
+              <span class="serif-accent">Plantation Management &amp; Worker Wage Tracking System</span>
+            </div>
+             <figure class="project-shot">
+              <img src="image/estateflow.jpg" alt="EstateFlow plantation manager dashboard on laptop and phone" width="1200" height="675" loading="lazy">
+            </figure>            
+            <div class="card-links">
+              <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+              <!-- <span class="soon" aria-disabled="true">Live demo: coming soon</span> -->
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <p class="label">The problem</p>
+              <p>Plantation operations need accurate tracking of workers, harvests, and wages, and it is easy for approved quantities and payments to fall out of step.</p>
+            </div>
+            <div class="case-block solution">
+              <p class="label">The solution</p>
+              <ul>
+                <li>Django and MySQL web application to manage workers, crops, harvest records, and worker payments.</li>
+                <li>Harvest approval workflow and wage-balance tracking based on approved quantities and crop-specific rates.</li>
+                <li>Payment recording and history, with role-based manager and supervisor dashboards.</li>
+                <li>Demo SMS flow that simulates harvest-approval and payment-confirmation messages; real SMS delivery is not yet integrated.</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="tags" aria-label="Technologies used">
+            <li class="tag tag-red">Python</li>
+            <li class="tag">Django</li>
+            <li class="tag">MySQL</li>
+            <li class="tag">HTML</li>
+            <li class="tag">CSS</li>
+          </ul>
+        </article>
+
+        <!-- ===== Project 3: Bee.io ===== -->
+        <article class="project" id="bee-io">
+          <div class="project-head">
+            <div>
+              <span class="big-num">03</span>
+              <h2>Bee.io</h2>
+              <span class="serif-accent">AI Marketing Image Generation System</span>
+            </div>
+<figure class="project-shot">
+  <img src="image/bee-io.jpg" alt="VaultGuard password manager showing the Add New Account form" width="1200" height="675" loading="lazy">
+</figure>
+            <div class="card-links">
+              <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+              <!-- <span class="soon" aria-disabled="true">Live demo: coming soon</span> -->
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <p class="label">The problem</p>
+              <p>Producing advertisement poster concepts from a product image usually takes manual design work for every variation.</p>
+            </div>
+            <div class="case-block solution">
+              <p class="label">The solution</p>
+              <ul>
+                <li>Multi-model AI workflow combining LLaVA, FLUX, and Real-ESRGAN to generate advertisement poster concepts from product images and text prompts.</li>
+                <li>Python orchestration layer for sequential model inference, caption generation, and poster composition.</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="tags" aria-label="Technologies used">
+            <li class="tag tag-red">Python</li>
+            <li class="tag">LLaVA</li>
+            <li class="tag">FLUX</li>
+            <li class="tag">Real-ESRGAN</li>
+          </ul>
+        </article>
+
+        <!-- ===== Project 4: Inventra ===== -->
+        <article class="project" id="inventra">
+          <div class="project-head">
+            <div>
+              <span class="big-num">04</span>
+              <h2>Inventra</h2>
+              <span class="serif-accent">Intelligent Supermarket Inventory &amp; Optimization System</span>
+            </div>
+<figure class="project-shot">
+  <img src="image/inventra.jpg" alt="VaultGuard password manager showing the Add New Account form" width="1200" height="675" loading="lazy">
+</figure>
+            <div class="card-links">
+              <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">View on GitHub →</a>
+              <!-- <span class="soon" aria-disabled="true">Live demo: coming soon</span> -->
+            </div>
+          </div>
+
+          <div class="case-grid">
+            <div class="case-block">
+              <p class="label">The problem</p>
+              <p>Supermarkets need to keep track of stock levels, expiry dates, and reordering decisions across products, suppliers, purchases, and sales.</p>
+            </div>
+            <div class="case-block solution">
+              <p class="label">The solution</p>
+              <ul>
+                <li>FastAPI and MySQL system to manage products, suppliers, purchases, sales, and stock levels.</li>
+                <li>Stock movement tracking, batch expiry monitoring, and low-stock alerts.</li>
+                <li>Reorder suggestions and inventory analytics.</li>
+              </ul>
+            </div>
+          </div>
+
+          <ul class="tags" aria-label="Technologies used">
+            <li class="tag tag-red">Python</li>
+            <li class="tag">FastAPI</li>
+            <li class="tag">SQLAlchemy</li>
+            <li class="tag">MySQL</li>
+            <li class="tag">Pydantic</li>
+            <li class="tag">JWT</li>
+            <li class="tag">JavaScript</li>
+          </ul>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ===== CTA Band ===== -->
+    <section class="section section-dark">
+      <div class="container cta-inner" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:2rem">
+        <div>
+          <span class="eyebrow">Want to see more?</span>
+          <h2 style="margin-top:0.8rem">Let's discuss <span class="serif-accent">the work</span></h2>
+        </div>
+        <a href="contact.html" class="btn btn-primary">Contact Me →</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Shared Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Naveen Raj. Python Developer &amp; Software Engineer.</p>
+      <div class="footer-links">
+        <a href="mailto:naveenrajnavi4@gmail.com">Email</a>
+        <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://linkedin.com/in/naveenraj" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>

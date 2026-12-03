@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Naveen Raj by email, GitHub, or LinkedIn, or send a message through the form.">
+  <title>Contact | Naveen Raj</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== Shared Header ===== -->
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a href="index.html" class="brand">Naveen<span>.</span></a>
+      <button class="menu-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="primary-nav" class="nav-links" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== Page Hero ===== -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Contact</span>
+      <div class="status-badge" role="status">
+        <span class="pulse-dot" aria-hidden="true"></span>
+        <span>Open to work </span>
+      </div>
+        <h1 style="margin-top:1rem">Let's <span class="serif-accent">talk</span></h1>
+        <p>Whether you have a fresher role, a project idea, or a question about my work, I'd be glad to hear from you.</p>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:1rem">
+      <div class="container contact-grid">
+
+        <!-- ===== Direct Contact Methods ===== -->
+        <div>
+          <div class="contact-method">
+            <div>
+              <p class="label">Email</p>
+              <p class="value">naveenrajnavi4@gmail.com</p>
+            </div>
+            <button class="btn btn-ghost" data-copy="naveenrajnavi4@gmail.com" data-label="Copy email">Copy email</button>
+          </div>
+
+          <div class="contact-method">
+            <div>
+              <p class="label">GitHub</p>
+              <a class="value" href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">github.com/Naveennavi1</a>
+            </div>
+            <a href="https://github.com/Naveennavi1" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Open →</a>
+          </div>
+
+          <div class="contact-method">
+            <div>
+              <p class="label">LinkedIn</p>
+              <a class="value" href="https://www.linkedin.com/in/naveen-raj-4a25b8255" target="_blank" rel="noopener noreferrer">linkedin.com/in/naveenraj</a>
+            </div>
+            <a href="https://www.linkedin.com/in/naveen-raj-4a25b8255" class="btn btn-ghost" target="_blank" rel="noopener noreferrer">Open →</a>
+          </div>
+
+          <div class="copy-box">
+            <div>
+              <p class="label" style="color:#A9A9A9;margin-bottom:0.2rem">Quick copy</p>
+              <p class="value">naveenrajnavi4@gmail.com</p>
+            </div>
+            <button class="btn" data-copy="naveenrajnavi4@gmail.com" data-label="Copy to clipboard">Copy to clipboard</button>
+          </div>
+        </div>
+
+        <!-- ===== Contact Form Layout ===== -->
+        <form class="card form-card" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="thank-you.html">
+          <input type="hidden" name="form-name" value="contact">
+         <p style="display:none">
+         <label>Don't fill this out if you're human: <input name="bot-field"></label>
+         </p>
+          <h3 style="margin-bottom:0.4rem">Send a <span class="serif-accent">message</span></h3>
+          <p class="muted" style="margin-bottom:2rem">Fill in the details below and I'll get back to you.</p>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Full name</label>
+              <input type="text" id="name" name="name" placeholder="Your name" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email address</label>
+              <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="topic">Topic</label>
+            <select id="topic" name="topic" required>
+              <option value="">Select a topic</option>
+              <option value="job">Job opportunity</option>
+              <option value="project">Project collaboration</option>
+              <option value="question">Question about my work</option>
+              <option value="other">Something else</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me a little about what you have in mind..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" style="width:100%">Send Message →</button>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== Shared Footer ===== -->
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <p>© 2026 Naveen Raj. Python Developer &amp; Software Engineer.</p>
+      <div class="footer-links">
+        <a href="mailto:naveenrajnavi4@gmail.com">Email</a>
+        <a href="https://github.com/Naveennavi1" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/naveen-raj-4a25b8255" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
